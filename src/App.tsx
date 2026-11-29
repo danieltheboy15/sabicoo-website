@@ -78,10 +78,12 @@ export default function App() {
       const validPages = ['home', 'services', 'extraordinary', 'how-it-works', 'insights', 'contact', 'portal'];
 
       let page = 'home';
-      if (searchParam && validPages.includes(searchParam)) {
-        page = searchParam;
-      } else if (path && validPages.includes(path)) {
-        page = path;
+      const normalizedParam = searchParam === 'beyond' ? 'extraordinary' : searchParam;
+      const normalizedPath = path === 'beyond' ? 'extraordinary' : path;
+      if (normalizedParam && validPages.includes(normalizedParam)) {
+        page = normalizedParam;
+      } else if (normalizedPath && validPages.includes(normalizedPath)) {
+        page = normalizedPath;
       }
 
       let tab: 'tier-1' | 'tier-2' = 'tier-1';

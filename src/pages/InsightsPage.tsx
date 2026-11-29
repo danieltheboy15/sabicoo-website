@@ -76,7 +76,7 @@ export const InsightsPage: React.FC<InsightsPageProps> = ({
               className="inline-flex items-center gap-2 text-xs sm:text-sm font-bold text-[#38BDF8] hover:text-white transition-colors mb-8 cursor-pointer whitespace-nowrap"
             >
               <ArrowLeft className="w-4 h-4" />
-              <span>Back to Insights from SabiCoo</span>
+              <span>Back to Insights from SabiCOO</span>
             </button>
 
             <div className="flex flex-wrap items-center gap-2.5 text-xs sm:text-sm font-semibold text-slate-300 mb-4">
@@ -186,7 +186,7 @@ export const InsightsPage: React.FC<InsightsPageProps> = ({
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="flex items-center justify-between gap-4 mb-10">
               <h3 className="font-display font-bold text-2xl sm:text-3xl text-[#021347]">
-                More from SabiCoo
+                More from SabiCOO
               </h3>
               <button
                 onClick={() => onSelectArticle(null)}
@@ -255,7 +255,7 @@ export const InsightsPage: React.FC<InsightsPageProps> = ({
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="max-w-3xl">
             <h1 className="font-display font-extrabold text-3xl sm:text-5xl md:text-6xl text-white tracking-tight leading-[1.12]">
-              Insight from SabiCoo
+              Insights from SabiCOO
             </h1>
             <p className="mt-4 text-base sm:text-xl text-slate-200 leading-relaxed font-normal">
               Practical playbooks and straight-talking guidance on fixing bottlenecks, organizing growing teams, and building businesses that run reliably.

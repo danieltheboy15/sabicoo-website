@@ -212,7 +212,7 @@ export const Footer: React.FC<FooterProps> = ({
                 </li>
                 <li>
                   <button onClick={() => onNavigatePage('extraordinary')} className="hover:text-[#1896FA] transition-colors cursor-pointer text-left">
-                    Extraordinary Engagements
+                    Beyond
                   </button>
                 </li>
                 <li>

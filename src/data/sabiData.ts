@@ -309,17 +309,17 @@ export const SERVICES_MANDATES: ServiceItem[] = [
   {
     id: "special-projects",
     number: "06",
-    title: "Special Projects",
-    subtitle: "Custom, high-stakes deliverables outside standard categories",
+    title: "ET AL.",
+    subtitle: "Bespoke & additional mandates beyond the five core disciplines",
     audience: "Enterprise Executives, Institutional Task Forces",
-    description: "Any well-scoped, critical operational deliverable that does not fit neatly into conventional advisory categories. If the deliverable is clear, the problem is real, and the outcome is measurable, our senior team will evaluate and execute.",
+    description: "Any well-scoped operational, institutional, or executive mandate that falls outside the five standard categories above. Whether it is a special initiative, cross-functional turnaround, or custom engagement, if the goal is clear and measurable, our senior team will evaluate and execute.",
     deliverables: [
-      "Custom scoping document with strict acceptance criteria",
-      "Dedicated project governance team",
-      "Executive handover upon milestone completion"
+      "Bespoke mandate scoping with clear acceptance criteria",
+      "Dedicated senior execution & task-force governance",
+      "Structured handover upon milestone completion"
     ],
     typicalDuration: "Determined by Scope",
-    highlightMetric: "Senior Execution on Complex Mandates",
+    highlightMetric: "Senior Execution Across Bespoke Mandates",
     iconUrl: "https://cdn.prod.website-files.com/69db77b97c71293341bfa085/69ec9563999454cd5a260cd5_ICon%20(76).svg"
   }
 ];
@@ -693,7 +693,7 @@ export const FAQS: FaqItem[] = [
   {
     category: "Engagements",
     question: "Can we switch from Tier 1 to an ongoing advisory arrangement later?",
-    answer: "Yes. Many founders who complete a Tier 1 surgical sprint transition into a quarterly Strategic Advisory mandate (under Extraordinary Engagements) to have our senior partners join quarterly board reviews and monitor governance metrics."
+    answer: "Yes. Many founders who complete a Tier 1 surgical sprint transition into a quarterly Strategic Advisory mandate (under Beyond) to have our senior partners join quarterly board reviews and monitor governance metrics."
   },
   {
     category: "Execution",

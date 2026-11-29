@@ -19,7 +19,7 @@ export const Navbar: React.FC<NavbarProps> = ({
   const navItems = [
     { id: 'home', label: 'Home' },
     { id: 'services', label: 'Services' },
-    { id: 'extraordinary', label: 'Extraordinary Engagements' },
+    { id: 'extraordinary', label: 'Beyond' },
     { id: 'how-it-works', label: 'How It Works' },
     { id: 'insights', label: 'Insights' }
   ];

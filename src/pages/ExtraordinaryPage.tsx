@@ -38,7 +38,7 @@ export const ExtraordinaryPage: React.FC<ExtraordinaryPageProps> = ({
   onSelectTrack
 }) => {
   const handleDiscuss = (mandateTitle: string) => {
-    onSelectTrack(`Extraordinary Mandate - ${mandateTitle}`);
+    onSelectTrack(`Beyond Mandate - ${mandateTitle}`);
     onNavigate('contact');
   };
 
@@ -48,7 +48,7 @@ export const ExtraordinaryPage: React.FC<ExtraordinaryPageProps> = ({
       <section className="pt-16 pb-20 border-b border-white/10 bg-[#010924] text-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <h1 className="font-display font-extrabold text-4xl sm:text-5xl md:text-6xl uppercase tracking-tight text-white leading-tight">
-            Extraordinary Engagements
+            Beyond
           </h1>
 
           <p className="mt-5 text-base sm:text-xl md:text-2xl text-white/95 max-w-3xl leading-relaxed font-semibold">

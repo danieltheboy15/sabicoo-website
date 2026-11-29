@@ -129,7 +129,7 @@ export const ComparisonSection: React.FC<ComparisonSectionProps> = ({
                 </div>
 
                 <h3 className="font-display font-bold text-xl sm:text-2xl text-[#021347] mb-2 group-hover:text-[#1896FA] transition-colors">
-                  Extraordinary Engagements
+                  Beyond
                 </h3>
 
                 <p className="text-xs sm:text-sm text-[#021347] leading-relaxed mb-4 font-bold">
@@ -306,7 +306,7 @@ export const ComparisonSection: React.FC<ComparisonSectionProps> = ({
               </div>
 
               <h3 className="font-display font-bold text-2xl sm:text-3xl text-[#021347] mb-2 group-hover:text-[#1896FA] transition-colors">
-                Extraordinary Engagements
+                Beyond
               </h3>
 
               <p className="text-base sm:text-lg text-[#021347] leading-relaxed mb-6 font-bold">
@@ -316,7 +316,7 @@ export const ComparisonSection: React.FC<ComparisonSectionProps> = ({
               <div className="rounded-2xl overflow-hidden bg-white border border-gray-200 mb-5 shadow-sm">
                 <img
                   src="https://res.cloudinary.com/dpsvazol5/image/upload/v1793467075/Sunlit_Boardroom_Overlooking_the_City_lkey8t.png"
-                  alt="Extraordinary Engagements"
+                  alt="Beyond"
                   className="w-full h-auto object-contain"
                 />
               </div>
